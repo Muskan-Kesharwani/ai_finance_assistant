@@ -1,0 +1,9 @@
+.DS_Store
+.pytest_cache/
+.venv/
+finni_venv/
+__pycache__/
+*.pyc
+.env.local
+.env/.env
+poetry.lock

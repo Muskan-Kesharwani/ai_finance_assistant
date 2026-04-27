@@ -1,0 +1,28 @@
+[tool.poetry]
+name = "ai-finance-assistant"
+version = "0.1.0"
+description = "A multi-agent AI finance assistant for financial literacy, market snapshots, portfolio analysis, and goal planning."
+authors = ["mkesharwani"]
+readme = "PROJECT_README.md"
+packages = [{ include = "src" }]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+altair = "^6.1.0"
+openai = "^2.32.0"
+pandas = "^2.3.3"
+python-dotenv = "^1.1.1"
+PyYAML = "^6.0.3"
+streamlit = "^1.56.0"
+yfinance = "^0.2.65"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.4.2"
+
+[tool.poetry.scripts]
+run-finance-assistant = "src.web_app.runner:run"
+run-finance-tests = "src.web_app.runner:run_tests"
+
+[build-system]
+requires = ["poetry-core>=1.8.0"]
+build-backend = "poetry.core.masonry.api"

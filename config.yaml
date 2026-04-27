@@ -1,0 +1,19 @@
+app:
+  name: "AI Finance Assistant"
+  version: "1.0.0"
+
+llm:
+  model: "gpt-4"
+  temperature: 0.3
+
+api:
+  alpha_vantage:
+    base_url: "https://www.alphavantage.co/query"
+
+  yfinance:
+    enabled: true
+  
+rag:
+  vector_store: "chroma"
+  chunk_size: 500
+  chunk_overlap: 50

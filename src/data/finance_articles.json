@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "What is a Stock?",
+    "category": "basics",
+    "content": "A stock represents partial ownership in a company. When you buy shares, you participate in the company's future results. Stock prices move because investors continuously reassess growth, risk, profits, and the broader economy."
+  },
+  {
+    "id": 2,
+    "title": "Understanding Diversification",
+    "category": "basics",
+    "content": "Diversification means spreading your money across different investments instead of relying on a single company or asset. It helps reduce the damage from one investment performing badly. Diversification does not eliminate risk, but it can make outcomes more stable over time."
+  },
+  {
+    "id": 3,
+    "title": "What is Compound Interest?",
+    "category": "basics",
+    "content": "Compound interest is the process of earning returns on both your original money and the returns that have already accumulated. The longer money stays invested, the more powerful compounding becomes. Time in the market often matters more than trying to perfectly time the market."
+  },
+  {
+    "id": 4,
+    "title": "Tax Loss Harvesting",
+    "category": "taxes",
+    "content": "Tax loss harvesting involves selling investments at a loss to offset taxable gains. It can improve after-tax outcomes, but investors need to respect wash-sale rules. It is a tax-management strategy, not a reason by itself to buy or sell an investment."
+  },
+  {
+    "id": 5,
+    "title": "401(k) Basics",
+    "category": "retirement",
+    "content": "A 401(k) is an employer-sponsored retirement account that may offer tax advantages and matching contributions. Traditional contributions can reduce taxable income today, while Roth contributions are usually taxed now and may be withdrawn tax-free later. Match dollars are often one of the highest-value benefits available to employees."
+  },
+  {
+    "id": 6,
+    "title": "What is an ETF?",
+    "category": "basics",
+    "content": "An exchange-traded fund, or ETF, is a basket of securities that trades on an exchange like a stock. ETFs can offer instant diversification and are commonly used for broad market exposure. Investors should still review fees, holdings, and strategy before buying."
+  },
+  {
+    "id": 7,
+    "title": "Emergency Funds First",
+    "category": "planning",
+    "content": "An emergency fund is cash set aside for unexpected expenses such as job loss, medical bills, or urgent repairs. Many beginners build this buffer before taking major investment risk. A cash reserve can prevent having to sell investments at a bad time."
+  },
+  {
+    "id": 8,
+    "title": "Risk Tolerance and Time Horizon",
+    "category": "planning",
+    "content": "Risk tolerance describes how much volatility an investor can emotionally and financially handle. Time horizon describes how long money can stay invested before it is needed. Longer time horizons often allow investors to take more risk, but personal comfort still matters."
+  },
+  {
+    "id": 9,
+    "title": "Roth IRA Overview",
+    "category": "retirement",
+    "content": "A Roth IRA is a retirement account funded with money that has already been taxed. Qualified withdrawals in retirement can be tax-free. It can be a strong option for investors who expect higher taxes later or value flexible tax treatment."
+  },
+  {
+    "id": 10,
+    "title": "Capital Gains Taxes",
+    "category": "taxes",
+    "content": "Capital gains taxes apply when investments are sold for more than their cost basis. Short-term gains are usually taxed at higher ordinary income rates, while long-term gains often receive more favorable rates. Holding period can materially affect after-tax returns."
+  },
+  {
+    "id": 11,
+    "title": "Dollar-Cost Averaging",
+    "category": "planning",
+    "content": "Dollar-cost averaging means investing a fixed amount on a regular schedule. This approach reduces the pressure of choosing one perfect entry point. It can help investors stay disciplined, especially when markets feel uncertain."
+  },
+  {
+    "id": 12,
+    "title": "Index Fund Basics",
+    "category": "basics",
+    "content": "An index fund is designed to track a market benchmark such as the S&P 500. These funds usually emphasize broad diversification and low cost. For many beginners, index investing provides a simple path to long-term market participation."
+  }
+]
